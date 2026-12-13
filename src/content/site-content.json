@@ -1,0 +1,274 @@
+{
+  "brand": {
+    "name": "ZEROKHANN",
+    "tagline": "Digital Goods & Bespoke Engineering",
+    "email": "hello@zerokhann.com",
+    "location": "Remote Worldwide",
+    "url": "https://zerokhann.com",
+    "availability": "Available for Q1 Commissions"
+  },
+  "navigation": {
+    "links": [
+      { "label": "Services", "href": "/services" },
+      { "label": "Products", "href": "/products" },
+      { "label": "About", "href": "/about" },
+      { "label": "Contact", "href": "/contact" }
+    ],
+    "cta": { "label": "Start a Project", "href": "/contact" }
+  },
+  "hero": {
+    "eyebrow": "DIGITAL GOODS & CREATIVE ENGINEERING",
+    "headlineLines": [
+      "CRAFTING",
+      "HIGH-VELOCITY",
+      "DIGITAL ARTIFACTS"
+    ],
+    "subheadline": "Production-ready UI kits, motion systems, and bespoke web architecture engineered for founders, studios, and ambitious digital brands.",
+    "primaryCta": { "label": "Explore Digital Goods", "href": "/products" },
+    "secondaryCta": { "label": "Book a Commission", "href": "/contact" },
+    "scrollCue": "Scroll to explore"
+  },
+  "services": {
+    "eyebrow": "01 / SERVICES",
+    "heading": "Bespoke engineering for brands that refuse to blend in.",
+    "subheading": "From zero-to-one product launches to flagship marketing sites with 60fps WebGL and GSAP choreography.",
+    "items": [
+      {
+        "id": "web-architecture",
+        "index": "01",
+        "title": "Flagship Web Experiences",
+        "summary": "Awwwards-caliber Next.js & TypeScript builds engineered with cinematic motion, crisp typography, and sub-second page loads.",
+        "deliverables": ["Next.js App Router", "GSAP & Framer Motion", "95+ Lighthouse Score"],
+        "turnaround": "3–5 Weeks"
+      },
+      {
+        "id": "design-systems",
+        "index": "02",
+        "title": "Design Systems & UI Kits",
+        "summary": "Scalable token architectures, accessible component libraries, and interactive Figma-to-code systems built for velocity.",
+        "deliverables": ["Design Tokens", "Radix / shadcn Primitives", "Interactive Docs"],
+        "turnaround": "2–4 Weeks"
+      },
+      {
+        "id": "webgl-3d",
+        "index": "03",
+        "title": "Interactive 3D & Shaders",
+        "summary": "Lightweight Three.js and React Three Fiber scenes that elevate product storytelling without sacrificing mobile frame rates.",
+        "deliverables": ["React Three Fiber", "Custom GLSL Shaders", "Lazy-Loaded Assets"],
+        "turnaround": "2–3 Weeks"
+      },
+      {
+        "id": "digital-commerce",
+        "index": "04",
+        "title": "Digital Storefronts",
+        "summary": "High-converting storefronts for creators and SaaS teams selling templates, licenses, and digital memberships.",
+        "deliverables": ["Instant Delivery Flows", "License Management", "SEO & Schema"],
+        "turnaround": "3–4 Weeks"
+      }
+    ]
+  },
+  "products": {
+    "eyebrow": "02 / DIGITAL GOODS",
+    "heading": "Curated digital products built for immediate deployment.",
+    "subheading": "Every kit is battle-tested in production, documented cleanly, and licensed for commercial client work.",
+    "items": [
+      {
+        "id": "zk-obsidian-ui",
+        "slug": "obsidian-ui-system",
+        "title": "Obsidian UI System",
+        "category": "Design System",
+        "price": "$149",
+        "badge": "Bestseller",
+        "description": "180+ dark-mode React & Tailwind v4 components with spring physics, accessible dialogs, and complete Figma tokens.",
+        "features": ["180+ Components", "Figma + React 19", "Lifetime Updates"],
+        "image": "/assets/new/product-obsidian.svg",
+        "accent": "#C8F542"
+      },
+      {
+        "id": "zk-kinetic-motion",
+        "slug": "kinetic-motion-pack",
+        "title": "Kinetic Motion Pack",
+        "category": "Animation Kit",
+        "price": "$99",
+        "badge": "New Release",
+        "description": "40+ plug-and-play GSAP ScrollTrigger scenes, curtain preloaders, magnetic cursors, and Lenis scroll primitives.",
+        "features": ["GSAP + Lenis", "Reduced Motion Ready", "TypeScript"],
+        "image": "/assets/new/product-kinetic.svg",
+        "accent": "#60A5FA"
+      },
+      {
+        "id": "zk-monolith-saas",
+        "slug": "monolith-saas-template",
+        "title": "Monolith SaaS Starter",
+        "category": "Next.js Template",
+        "price": "$179",
+        "badge": "Pro Stack",
+        "description": "Full-stack Next.js App Router boilerplate with validated forms, rate-limited APIs, MDX docs, and editorial landing pages.",
+        "features": ["App Router", "Zod + Rate Limit", "SEO Structured Data"],
+        "image": "/assets/new/product-monolith.svg",
+        "accent": "#F472B6"
+      },
+      {
+        "id": "zk-vertex-shaders",
+        "slug": "vertex-shader-vault",
+        "title": "Vertex Shader Vault",
+        "category": "3D & WebGL",
+        "price": "$129",
+        "badge": "60 FPS",
+        "description": "24 custom GLSL shaders and React Three Fiber hero canvases tuned for low GPU overhead and crisp retina rendering.",
+        "features": ["24 GLSL Shaders", "R3F Components", "Mobile Fallbacks"],
+        "image": "/assets/new/product-vertex.svg",
+        "accent": "#34D399"
+      },
+      {
+        "id": "zk-folio-editorial",
+        "slug": "folio-editorial-kit",
+        "title": "Folio Editorial Kit",
+        "category": "Portfolio",
+        "price": "$89",
+        "badge": "Studio Pick",
+        "description": "Minimalist case-study architecture with split-screen reveals, smooth route transitions, and modular JSON content.",
+        "features": ["JSON Content", "Page Transitions", "Custom Cursor"],
+        "image": "/assets/new/product-folio.svg",
+        "accent": "#FBBF24"
+      },
+      {
+        "id": "zk-icon-foundry",
+        "slug": "zero-icon-foundry",
+        "title": "Zero Icon Foundry",
+        "category": "Iconography",
+        "price": "$59",
+        "badge": "Vector",
+        "description": "600+ precision-aligned 24px grid SVG icons engineered for developer tools, fintech dashboards, and creative suites.",
+        "features": ["600+ SVG Icons", "React Package", "Figma Library"],
+        "image": "/assets/new/product-icons.svg",
+        "accent": "#A78BFA"
+      }
+    ]
+  },
+  "stats": {
+    "eyebrow": "03 / IMPACT",
+    "heading": "Engineered for measurable velocity.",
+    "items": [
+      { "value": 4200, "suffix": "+", "label": "Digital Licenses Shipped" },
+      { "value": 98, "suffix": "%", "label": "Client Satisfaction Rate" },
+      { "value": 60, "suffix": "fps", "label": "Target Motion Frame Rate" },
+      { "value": 99, "suffix": "", "label": "Lighthouse SEO & Perf" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "04 / CLIENT VOICES",
+    "heading": "Trusted by founders, design leads, and independent studios.",
+    "items": [
+      {
+        "quote": "ZEROKHANN transformed our flagship launch. The preloader handoff, scroll pacing, and clean TypeScript architecture felt like working with a tier-one product studio.",
+        "author": "Marcus Vance",
+        "role": "Founder",
+        "company": "Kinetix Labs"
+      },
+      {
+        "quote": "Obsidian UI shaved six weeks off our frontend roadmap. Every component respects keyboard navigation and reduced motion out of the box.",
+        "author": "Elena Rostova",
+        "role": "VP of Design",
+        "company": "Vektor Cloud"
+      },
+      {
+        "quote": "Rare combination of visual taste and systems rigor. Our conversion rate jumped 34% in the first month after launching the new storefront.",
+        "author": "Devon Brooks",
+        "role": "Head of Growth",
+        "company": "Linearity Studio"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "05 / FAQ",
+    "heading": "Common questions, clear answers.",
+    "items": [
+      {
+        "question": "What license comes with ZEROKHANN digital products?",
+        "answer": "Every digital product includes a commercial license for unlimited personal and client projects. You may not redistribute or resell the raw kit as a competing template or UI library."
+      },
+      {
+        "question": "How do custom engineering commissions work?",
+        "answer": "We start with a 30-minute discovery call to align on scope, timeline, and visual direction. Projects run in weekly milestone sprints with a live staging URL from week one."
+      },
+      {
+        "question": "Are the animations accessible and mobile-friendly?",
+        "answer": "Yes. All motion is built on GPU-composited transform and opacity properties, automatically scales down on mobile viewports, and honors the prefers-reduced-motion media query."
+      },
+      {
+        "question": "What tech stack do you build with?",
+        "answer": "Our core stack is Next.js (App Router), TypeScript, Tailwind CSS, shadcn/ui, Framer Motion, GSAP ScrollTrigger, Lenis, and React Three Fiber for lightweight 3D."
+      },
+      {
+        "question": "Do you offer post-launch support or updates?",
+        "answer": "All digital products receive lifetime minor and major version updates. Custom client builds include a 30-day post-launch warranty and optional monthly retainer support."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "READY TO SHIP",
+    "heading": "Let’s build something unmistakable.",
+    "subheading": "Whether you need a production-ready digital kit today or a bespoke flagship website, we’re ready to move fast.",
+    "primaryCta": { "label": "Start a Conversation", "href": "/contact" },
+    "secondaryCta": { "label": "Browse All Products", "href": "/products" }
+  },
+  "contact": {
+    "eyebrow": "06 / CONTACT",
+    "heading": "Tell us what you’re building.",
+    "subheading": "Expect a thoughtful response within 24 business hours.",
+    "serviceOptions": [
+      "Flagship Web Experience",
+      "Design System / UI Kit",
+      "Interactive 3D & Motion",
+      "Digital Product License Inquiry",
+      "Other Commission"
+    ],
+    "budgetOptions": [
+      "$2,500 – $5,000",
+      "$5,000 – $12,000",
+      "$12,000 – $25,000",
+      "$25,000+"
+    ]
+  },
+  "newsletter": {
+    "eyebrow": "DISPATCH",
+    "heading": "Get notified on new releases & shader drops.",
+    "subheading": "Zero spam. Only major product launches, motion breakdowns, and early-bird license codes.",
+    "placeholder": "you@studio.com",
+    "buttonLabel": "Subscribe"
+  },
+  "footer": {
+    "columns": [
+      {
+        "title": "Navigation",
+        "links": [
+          { "label": "Home", "href": "/" },
+          { "label": "Services", "href": "/services" },
+          { "label": "Products", "href": "/products" },
+          { "label": "About", "href": "/about" },
+          { "label": "Contact", "href": "/contact" }
+        ]
+      },
+      {
+        "title": "Digital Goods",
+        "links": [
+          { "label": "Obsidian UI System", "href": "/products#zk-obsidian-ui" },
+          { "label": "Kinetic Motion Pack", "href": "/products#zk-kinetic-motion" },
+          { "label": "Monolith SaaS Starter", "href": "/products#zk-monolith-saas" },
+          { "label": "Vertex Shader Vault", "href": "/products#zk-vertex-shaders" }
+        ]
+      },
+      {
+        "title": "Connect",
+        "links": [
+          { "label": "X / Twitter", "href": "https://x.com" },
+          { "label": "GitHub", "href": "https://github.com" },
+          { "label": "Dribbble", "href": "https://dribbble.com" },
+          { "label": "hello@zerokhann.com", "href": "mailto:hello@zerokhann.com" }
+        ]
+      }
+    ],
+    "copyright": "ZEROKHANN Studio. All rights reserved."
+  }
+}

@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ZEROKHANN — Digital Goods, Plans & License Keys Platform
 
-## Getting Started
+Full-stack Next.js 16 App Router store with Clerk authentication (Email + Password, Google OAuth, 6-box Email OTP), interactive SVG doodle mascot, Preloader Concept A ("Zero morph"), MongoDB Atlas + Mongoose, atomic slot-based stock reservation, private Supabase Storage, Gmail SMTP transactional & campaign emails, `@react-pdf/renderer` PDF invoices, Account Wallet (Add Funds in PKR & Crypto), My Plans with warranty replacements, Support Tickets, and an Admin Dashboard.
 
-First, run the development server:
+## Environment Setup
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm install
+cp .env.example .env.local
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Fill in `.env.local`:
+- `MONGODB_URI` — MongoDB Atlas connection string
+- `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY`, `CLERK_SECRET_KEY`, `CLERK_WEBHOOK_SECRET`
+- `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `SUPABASE_PRIVATE_BUCKET` (private bucket, e.g. `zerokhann-private`)
+- `GMAIL_USER`, `GMAIL_APP_PASSWORD`, `ADMIN_ALERT_EMAIL`
+- `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`
+- `LICENSE_ENCRYPTION_KEY` (32+ chars / 64 hex chars for AES-256-GCM)
+- `CRON_SECRET` (protects `/api/cron/daily`)
+- `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_WHATSAPP_NUMBER`
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Running Locally & Seeding
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+pnpm dev
+# Optional: seed products & variants into MongoDB
+npx tsx scripts/seed.ts
+```
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Managing the Store (Admin Guide)
+1. Promote your account to `admin` in MongoDB (`users` collection: `role: "admin"`).
+2. Visit `/admin` to access:
+   - **Payments Queue (`/admin/payments`):** Inspect uploaded PKR/Crypto proofs (signed URLs) and approve or reject in one click. Approval converts stock reservations, creates `ActivePlan` records, generates numbered PDF invoices, and emails the buyer.
+   - **Fulfillment Queue (`/admin/fulfillment`):** Complete own-account activations and invite links.
+   - **Inventory & CSV (`/admin/inventory`):** Bulk-import encrypted credentials/keys with slot capacity and batch labels.
+   - **Tickets (`/admin/tickets`):** Reply to customer support & warranty replacement tickets (with internal notes).
+   - **Newsletter (`/admin/newsletter`):** Send test emails or quota-aware campaigns within Gmail SMTP daily limits.
+   - **Audit Log (`/admin/audit-log`):** Immutable log of all admin actions.

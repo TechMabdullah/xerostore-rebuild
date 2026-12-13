@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#0E0E13"/>
+  <defs>
+    <radialGradient id="g_dashboard" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#C8F542" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0E0E13" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="p_dashboard" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(244,244,246,0.04)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#p_dashboard)"/>
+  <rect width="1600" height="1000" fill="url(#g_dashboard)"/>
+  <rect x="120" y="110" width="1360" height="780" rx="28" fill="#14141B" stroke="rgba(244,244,246,0.12)" stroke-width="2"/>
+  <rect x="120" y="110" width="1360" height="64" rx="28" fill="#181822"/>
+  <circle cx="176" cy="142" r="8" fill="#FF5F56"/>
+  <circle cx="204" cy="142" r="8" fill="#FFBD2E"/>
+  <circle cx="232" cy="142" r="8" fill="#27C93F"/>
+  <rect x="640" y="130" width="320" height="24" rx="12" fill="rgba(244,244,246,0.06)"/>
+  <rect x="180" y="230" width="520" height="240" rx="18" fill="#1A1A24" stroke="rgba(244,244,246,0.08)"/>
+  <rect x="216" y="268" width="140" height="28" rx="14" fill="#C8F542" fill-opacity="0.18"/>
+  <text x="236" y="287" fill="#C8F542" font-family="monospace" font-size="14" font-weight="700">ZEROKHANN</text>
+  <text x="216" y="352" fill="#F4F4F6" font-family="sans-serif" font-size="44" font-weight="700" letter-spacing="-1">OBSIDIAN UI</text>
+  <text x="216" y="396" fill="#9494A4" font-family="monospace" font-size="18">180+ DARK COMPONENTS</text>
+  <rect x="216" y="422" width="180" height="10" rx="5" fill="#C8F542"/>
+  <rect x="740" y="230" width="680" height="240" rx="18" fill="#1A1A24" stroke="rgba(244,244,246,0.08)"/>
+  <circle cx="1080" cy="350" r="78" stroke="#C8F542" stroke-width="2" stroke-dasharray="8 8"/>
+  <circle cx="1080" cy="350" r="44" fill="#C8F542" fill-opacity="0.2" stroke="#C8F542" stroke-width="2"/>
+  <rect x="180" y="510" width="390" height="320" rx="18" fill="#1A1A24" stroke="rgba(244,244,246,0.08)"/>
+  <rect x="216" y="554" width="220" height="16" rx="8" fill="rgba(244,244,246,0.16)"/>
+  <rect x="216" y="592" width="310" height="12" rx="6" fill="rgba(244,244,246,0.08)"/>
+  <rect x="216" y="620" width="270" height="12" rx="6" fill="rgba(244,244,246,0.08)"/>
+  <rect x="216" y="744" width="140" height="44" rx="22" fill="#C8F542"/>
+  <rect x="605" y="510" width="390" height="320" rx="18" fill="#1A1A24" stroke="rgba(244,244,246,0.08)"/>
+  <path d="M645 760 L725 660 L805 710 L895 585 L955 620" stroke="#C8F542" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1030" y="510" width="390" height="320" rx="18" fill="#1A1A24" stroke="rgba(244,244,246,0.08)"/>
+  <rect x="1070" y="556" width="140" height="100" rx="12" fill="rgba(244,244,246,0.05)" stroke="rgba(244,244,246,0.1)"/>
+  <rect x="1235" y="556" width="140" height="100" rx="12" fill="rgba(244,244,246,0.05)" stroke="rgba(244,244,246,0.1)"/>
+  <rect x="1070" y="680" width="305" height="100" rx="12" fill="#C8F542" fill-opacity="0.1" stroke="#C8F542" stroke-opacity="0.4"/>
+</svg>
